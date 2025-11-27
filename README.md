@@ -197,6 +197,4 @@ This project is licensed under the MIT License – you are free to use, modify, 
 
 ---
 
-If you want, I can **also create a `.gitignore`** for your Go project so that compiled binaries or temporary files don’t get pushed to GitHub.  
 
-Do you want me to do that next?
